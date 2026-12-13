@@ -85,6 +85,11 @@ val pluginRendererConfig = buildJsonValue {
         env = buildEnvs {
             normal("LIBGL_ES", "3")
 
+            // Mobilefast: relatorio de desempenho do SFPEW a cada 300 quadros
+            normal("SFPEW_PERF", "1")
+            normal("SFPEW_PERF_INTERVAL", "300")
+            normal("SFPEW_PERF_FILE", "sfpew_perf.txt")
+
             // SimpleFPEWrapper
             if (bundledBackends.isNotEmpty()) {
                 selectable(
