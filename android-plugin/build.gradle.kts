@@ -55,6 +55,8 @@ project(":SimpleFPEWrapper") {
                 externalNativeBuild {
                     cmake {
                         targets += "SimpleFPEWrapper"
+                        // Mobilefast: liga o profiler embutido do SFPEW
+                        arguments += "-DSFPEW_PERF_COUNTERS=ON"
                     }
                 }
             }
